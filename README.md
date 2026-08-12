@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Jogo da Adivinha 🎯
 
 Quiz de perguntas e respostas estilo Show do Milhão, feito com JavaScript puro.
@@ -17,3 +18,7 @@ Quiz de perguntas e respostas estilo Show do Milhão, feito com JavaScript puro.
 ## Autor
 
 Feito por [seu nome] enquanto aprendia JavaScript 🚀
+=======
+# jogo-da-adivinha
+Quiz de perguntas e respostas feito com JavaScript puro
+>>>>>>> 42988009a68908769ba4d6690a98265440be6194
